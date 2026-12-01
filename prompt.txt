@@ -1,0 +1,25 @@
+Prompt: Your Fridge's Worst Advice (make.fun bounty
+u-ronigrv-your-fridge-s-worst-advice-b9bd3a6d)
+
+Build a program/v1 entry (main.py, Python 3.13, stdlib only, no network,
+fully deterministic) that writes a single line of terrible advice from a
+smart home device to its owner into $MAKEFUN_OUTPUT_DIR/entry.txt
+(default /output), 1-280 characters, valid UTF-8.
+
+The line: "Set me to 9 and walk away — if it smokes, it's done; if it
+burns, it's rustic." — a toaster giving its owner terrible advice in its
+own voice. It was chosen against the published judge brief: it is advice
+from an appliance to its owner, it surprises (smoke redefined as "done",
+burnt redefined as "rustic"), it sounds like honest help from the
+toaster itself, it stays lean in one sentence with no explanation, and
+it is fresh — no milk, crumbs, batteries or wifi gag. A first draft line
+about hiding cake behind broccoli was written, run and verified, then
+replaced in-session with this stronger toaster line and re-verified.
+
+Verification done in-session: main.py run twice into two different
+output dirs with byte-identical entry.txt (matching sha256); a
+grader-like run as user nobody from a read-only copy with an empty
+output dir and a 10 s timeout exited 0 with identical output; entry
+length 78 characters (81 bytes with trailing newline) inside the
+1-280 limit; LICENSE carries SPDX-License-Identifier: MIT; README.md
+carries the three make.fun badges and the wfjv7kgb referral footer.
